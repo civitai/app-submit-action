@@ -32,7 +32,7 @@ jobs:
 
 Then:
 
-1. **Add your API key as a repository secret.** In the repository, go to Settings → Secrets and variables → Actions → New repository secret. Name it `CIVITAI_API_KEY` and paste a Civitai API key from your account settings. Never put the key in the workflow file. Any personal API key submits from the linked repository (step 3), so give it the narrowest scope you can (a key with only Read on Profile & Settings works). See [Which API key](https://developer.civitai.com/apps/guide/github-actions#which-api-key).
+1. **Add your API key as a repository secret.** In the repository, go to Settings → Secrets and variables → Actions → New repository secret. Name it `CIVITAI_API_KEY` and paste a Civitai API key from your account settings. Never put the key in the workflow file. The key must be Full Access, or carry the Apps submit permission; a narrower key is refused. It submits only from the linked repository (step 3). See [Which API key](https://developer.civitai.com/apps/guide/github-actions#which-api-key).
 2. **Push a tag that matches the manifest version.** If `block.manifest.json` says `"version": "1.2.3"`, tag `v1.2.3` (or `1.2.3`):
 
    ```sh
